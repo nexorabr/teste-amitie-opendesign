@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Amitié Boulangerie · Padaria e confeitaria em Americana</title>
+<meta name="description" content="Pães, café da manhã, doces e pizza de forno na Rua São Salvador, 965, em Americana-SP. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* Semente: web-prototype. Design system: warm-editorial. GT Sectra e Söhne são pagas:
+   Newsreader e Hanken Grotesk ocupam os mesmos papéis. */
+:root{
+  --bg:#FAF7F2; --surface-warm:#F1E3CF; --fg:#1C1A17; --muted-base:#8A817A;
+  --accent:#C0512F; --accent-on:#FFFFFF;
+  --muted:color-mix(in oklab,var(--muted-base) 45%,var(--fg));
+  --border:color-mix(in oklab,var(--fg) 16%,var(--bg));
+  --font-display:'Newsreader','Iowan Old Style',Charter,Georgia,serif;
+  --font-body:'Hanken Grotesk',-apple-system,system-ui,sans-serif;
+  --fs-h1:clamp(44px,7vw,100px); --fs-h2:clamp(34px,4.6vw,64px); --fs-h3:30px;
+  --fs-lead:20px; --fs-body:17px; --fs-meta:14px;
+  --gutter:20px; --container:1180px; --radius:12px;
+  --edge:max(var(--gutter),calc((100vw - var(--container))/2));
+  --ease:cubic-bezier(.2,0,0,1);
+}
+@media(min-width:921px){:root{--gutter:40px}}
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:var(--fs-body);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+p,figure,fieldset{margin:0}
+p{text-wrap:pretty}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;margin:0;text-wrap:balance}
+h1{font-size:var(--fs-h1);line-height:1;letter-spacing:-.035em}
+h2{font-size:var(--fs-h2);line-height:1.06;letter-spacing:-.025em}
+h3{font-size:var(--fs-h3);line-height:1.15;letter-spacing:-.01em}
+:focus-visible{outline:3px solid var(--fg);outline-offset:4px;border-radius:4px}
+.container{padding-inline:var(--edge)}
+.lead{font-size:var(--fs-lead);line-height:1.5;color:var(--muted);max-width:34ch}
+.meta,figcaption{font-size:var(--fs-meta);line-height:1.5;letter-spacing:.01em;color:var(--muted)}
+figcaption{margin-top:10px;max-width:44ch}
+.content-img{width:100%;border-radius:var(--radius)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 24px;border-radius:var(--radius);font-size:17px;font-weight:600;line-height:1.2;transition:transform 80ms var(--ease),background-color 150ms var(--ease),opacity 150ms var(--ease),visibility 150ms}
+.btn:active{transform:translateY(2px)}
+.btn-primary{background:var(--accent);color:var(--accent-on)}
+.btn-primary:hover{background:color-mix(in oklab,var(--accent) 88%,var(--fg))}
+.link{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;transition:text-decoration-thickness 150ms var(--ease)}
+.link:hover{text-decoration-thickness:3px}
+
+.topnav{position:sticky;top:0;z-index:10;background:var(--bg)}
+.topnav-inner{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+.logo{font-family:var(--font-display);font-size:26px;letter-spacing:-.02em;line-height:44px}
+.topnav nav{display:flex;align-items:center;gap:32px}
+.topnav nav>a:not(.btn){display:none;font-size:16px;line-height:44px}
+.topnav nav>a:not(.btn):hover{text-decoration:underline;text-underline-offset:6px}
+.topnav .btn{min-height:44px;padding:10px 18px;font-size:16px}
+.js .topnav .btn.off{opacity:0;visibility:hidden}
+
+/* abertura */
+.hero{display:grid}
+.hero figure{order:-1;margin-inline:calc(var(--edge)*-1)}
+.hero .content-img{border-radius:0}
+.hero h1{margin-top:24px}
+.hero h1 span{display:block}
+.hero-side .lead{margin:16px 0 22px}
+.hero-side .meta{margin-top:20px}
+
+/* o que tem */
+.plates{padding-top:88px}
+.plates-head .lead{margin-top:16px}
+.plates-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:52px;margin-top:40px}
+.plate h3{margin-top:18px}
+.plate p{color:var(--muted);margin-top:4px;max-width:32ch}
+.plate:nth-child(even){padding-left:17%}
+.plate.bleed{padding-left:0}
+.plate.bleed .content-img{width:100vw;max-width:none;margin-left:calc(var(--edge)*-1);border-radius:0}
+
+/* o lugar */
+.place{padding-block:104px 72px}
+.place-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px;margin-top:32px}
+.place .salao .content-img{width:100vw;max-width:none;margin-left:calc(var(--edge)*-1);border-radius:0}
+.address{margin-top:24px}
+.address p{color:var(--muted);margin-top:4px}
+
+/* mensagem pronta */
+.order{background:var(--surface-warm);padding-block:72px 80px}
+fieldset{border:0;padding:0;min-width:0;margin-top:28px}
+html:not(.js) fieldset{display:none}
+legend{padding:0;margin-bottom:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{position:relative;cursor:pointer}
+.chip input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.chip span{display:flex;align-items:center;gap:8px;min-height:48px;padding:10px 18px;border:1px solid var(--fg);border-radius:var(--radius);font-weight:600;line-height:1.2;transition:background-color 150ms var(--ease),color 150ms var(--ease)}
+.chip svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.chip .tick,.chip input:checked+span .plus{display:none}
+.chip input:checked+span .tick{display:block}
+.chip input:checked+span{background:var(--fg);color:var(--bg)}
+.chip input:focus-visible+span{outline:3px solid var(--fg);outline-offset:4px}
+.quote{font-family:var(--font-display);font-size:clamp(28px,3.3vw,44px);line-height:1.22;letter-spacing:-.015em;margin:44px 0 28px;text-wrap:pretty}
+.quote b{font-weight:400;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.16em}
+.order .meta{margin-top:16px;max-width:42ch}
+
+.pagefoot{padding-block:28px 36px;background:var(--surface-warm)}
+.pagefoot .container{display:flex;flex-wrap:wrap;gap:4px 32px;justify-content:space-between}
+.pagefoot a{display:inline-block;min-height:44px;line-height:44px;text-decoration:underline;text-underline-offset:4px}
+.pagefoot span{line-height:44px}
+
+@media(max-width:420px){.order .btn{width:100%}}
+@media(min-width:921px){
+  .topnav nav>a:not(.btn){display:block}
+  .js .topnav .btn.off{opacity:1;visibility:visible}
+  .hero{grid-template-columns:repeat(12,1fr);column-gap:24px;padding-top:44px}
+  .hero h1{grid-column:1/-1;margin:0 0 52px -.04em}
+  .hero-side{grid-column:1/5;align-self:end}
+  .hero figure{order:0;grid-column:5/-1;margin-inline:0 calc(var(--edge)*-1)}
+  .hero .content-img{border-radius:var(--radius) 0 0 var(--radius)}
+  .hero-side .lead{margin:0 0 28px}
+
+  .plates{padding-top:168px}
+  .plates-head{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;align-items:end}
+  .plates-head h2{grid-column:1/9}
+  .plates-head .lead{grid-column:9/-1;margin:0 0 6px}
+  .plates-grid{grid-template-columns:repeat(12,1fr);gap:96px 24px;margin-top:64px;align-items:start}
+  .plate:nth-child(n){padding:0}
+  .plate:nth-child(1){grid-column:1/7}
+  .plate:nth-child(2){grid-column:8/-1;margin-top:152px}
+  .plate:nth-child(3){grid-column:1/5}
+  .plate:nth-child(4){grid-column:6/-1;margin-top:40px}
+  .plate.bleed .content-img{width:calc(100% + var(--edge));border-radius:var(--radius) 0 0 var(--radius);margin-left:0}
+
+  .place{padding-block:176px 120px}
+  .place h2{max-width:17ch}
+  .place-grid{grid-template-columns:repeat(12,1fr);gap:24px;margin-top:56px;align-items:end}
+  .salao{grid-column:1/8}
+  .place .salao .content-img{width:calc(100% + var(--edge));border-radius:0 var(--radius) var(--radius) 0}
+  .lousa{grid-column:8/-1}
+  .fachada{display:contents}
+  .fachada figure{grid-column:6/-1;margin-top:72px}
+  .address{grid-column:1/6;grid-row:2;margin:0}
+  .address h3{font-size:44px;letter-spacing:-.02em}
+
+  .order{padding-block:128px 112px}
+  .order .container{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+  .order-pick{grid-column:1/6}
+  .order-msg{grid-column:7/-1}
+  .quote{margin:6px 0 36px;min-height:4.88em}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}.btn:active{transform:none}}
+</style>
+</head>
+<body>
+<header class="topnav" data-od-id="topnav">
+  <div class="container topnav-inner">
+    <a class="logo" href="#content">Amitié Boulangerie</a>
+    <nav aria-label="Principal">
+      <a href="#o-que-tem">O que tem</a>
+      <a href="#o-lugar">O lugar</a>
+      <a class="btn btn-primary" id="nav-cta" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%3F">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+  <section class="container hero" data-od-id="hero">
+    <h1><span>Amizade, em francês.</span> <span>Padaria, em Americana.</span></h1>
+    <div class="hero-side">
+      <p class="lead">Pães, café da manhã, doces e pizza de forno.</p>
+      <a class="btn btn-primary" data-cta href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%3F">Pedir no WhatsApp</a>
+      <p class="meta">Nota 4,4 no Google, em mais de mil avaliações.</p>
+    </div>
+    <figure><img class="content-img" src="img/flow-hero.jpg" width="1800" height="1004" fetchpriority="high" alt="Cesto de baguetes e pães sobre a mesa, diante da parede pêssego com raminhos desenhados"></figure>
+  </section>
+
+  <section class="container plates" id="o-que-tem" data-od-id="o-que-tem">
+    <div class="plates-head">
+      <h2>Pão, café, doce e&nbsp;pizza.</h2>
+      <p class="lead">Valores e o que tem no dia, a gente passa na conversa.</p>
+    </div>
+    <div class="plates-grid">
+      <article class="plate">
+        <img class="content-img" src="img/flow-baguete.jpg" width="1400" height="1400" loading="lazy" alt="Duas baguetes e um pão redondo num saco de papel">
+        <h3>Pães</h3>
+        <p>Baguetes e pães de casca crocante.</p>
+        <a class="link" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20pedir%20p%C3%A3es.%20O%20que%20tem%20hoje%20e%20quanto%20fica%3F">Pedir pães</a>
+      </article>
+      <article class="plate">
+        <img class="content-img" src="img/real-f2.jpg" width="1400" height="1050" loading="lazy" alt="Prato com pão tostado e ovos mexidos, ao lado de um cappuccino">
+        <h3>Café da manhã</h3>
+        <p>Pão tostado, ovos mexidos e cappuccino.</p>
+        <a class="link" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20queria%20saber%20do%20caf%C3%A9%20da%20manh%C3%A3.%20O%20que%20tem%20e%20quanto%20fica%3F">Perguntar do café da manhã</a>
+      </article>
+      <article class="plate">
+        <img class="content-img" src="img/flow-tortinhas.jpg" width="1045" height="1400" loading="lazy" alt="Tortinhas de frutas vermelhas num prato alto branco">
+        <h3>Doces</h3>
+        <p>Tortinhas de frutas vermelhas, mousses e bolos na vitrine.</p>
+        <a class="link" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20pedir%20doces.%20O%20que%20tem%20na%20vitrine%20hoje%20e%20quanto%20fica%3F">Pedir doces</a>
+      </article>
+      <article class="plate bleed">
+        <img class="content-img" src="img/real-f1.jpg" width="1400" height="940" loading="lazy" alt="Pizza saindo do forno na pá, com a borda estufada">
+        <h3>Pizza de forno</h3>
+        <p>Massa fina e borda estufada.</p>
+        <a class="link" href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20pedir%20pizza.%20Quais%20sabores%20tem%20hoje%20e%20quanto%20fica%3F">Pedir pizza</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="container place" id="o-lugar" data-od-id="o-lugar">
+    <h2>Tem mesa para sentar e ficar um pouco.</h2>
+    <div class="place-grid">
+      <figure class="salao">
+        <img class="content-img" src="img/real-f0.jpg" width="1400" height="934" loading="lazy" alt="Salão com a mesa de pães na frente e as mesas de madeira ao fundo">
+        <figcaption>O salão: pães na frente, mesas ao fundo.</figcaption>
+      </figure>
+      <figure class="lousa">
+        <img class="content-img" src="img/real-f4.jpg" width="1400" height="934" loading="lazy" alt="Balcão com vitrine de doces e a lousa escrita Bienvenue na parede pêssego">
+        <figcaption>Na lousa do balcão está escrito “Bienvenue”: <span style="white-space:nowrap">boas-vindas</span>.</figcaption>
+      </figure>
+      <div class="fachada">
+        <figure><img class="content-img" src="img/real-f5.jpg" width="1400" height="934" loading="lazy" alt="Fachada da Amitié Boulangerie, com jardim na frente"></figure>
+        <div class="address">
+          <h3>Rua São Salvador, 965</h3>
+          <p>Parque Residencial Nardini, Americana-SP</p>
+          <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Amiti%C3%A9+Boulangerie+Americana+SP">Abrir no mapa</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="order" id="pedir" data-od-id="pedir">
+    <div class="container">
+      <div class="order-pick">
+        <h2>Sua mensagem já sai pronta.</h2>
+        <fieldset>
+          <legend>Marque o que você quer pedir.</legend>
+          <div class="chips"><label class="chip"><input type="checkbox" value="pães" checked><span><svg class="plus" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Pães</span></label><label class="chip"><input type="checkbox" value="café da manhã"><span><svg class="plus" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Café da manhã</span></label><label class="chip"><input type="checkbox" value="doces"><span><svg class="plus" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Doces</span></label><label class="chip"><input type="checkbox" value="pizza"><span><svg class="plus" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg><svg class="tick" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg>Pizza</span></label></div>
+        </fieldset>
+      </div>
+      <div class="order-msg">
+        <p class="quote" id="msg" aria-live="polite">“Oi! Vi o site da Amitié e quero pedir <b>pães</b>. O que tem hoje e quanto fica?”</p>
+        <a class="btn btn-primary" id="send" data-cta href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20pedir%20p%C3%A3es.%20O%20que%20tem%20hoje%20e%20quanto%20fica%3F">Mandar no WhatsApp</a>
+        <p class="meta">Abre a conversa com (19) 99369-2000. Dá para mudar o texto antes de mandar.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="pagefoot meta" data-od-id="footer">
+  <div class="container"><span>Amitié Boulangerie, Americana-SP</span><a href="https://wa.me/5519993692000?text=Oi%21%20Vi%20o%20site%20da%20Amiti%C3%A9%20e%20quero%20fazer%20um%20pedido.%20O%20que%20tem%20hoje%3F">(19) 99369-2000</a></div>
+</footer>
+
+<script>
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('.chip input')),msg=document.getElementById('msg'),send=document.getElementById('send');
+  function update(){
+    var on=boxes.filter(function(b){return b.checked}).map(function(b){return b.value});
+    msg.textContent='';
+    var pre='“Oi! Vi o site da Amitié e quero '+(on.length?'pedir ':'fazer um pedido'),end='. O que tem hoje e quanto fica?”';
+    msg.append(pre);
+    on.forEach(function(v,i){
+      if(i)msg.append(i===on.length-1?' e ':', ');
+      var b=document.createElement('b');b.textContent=v;msg.append(b);
+    });
+    msg.append(end);
+    send.href='https://wa.me/5519993692000?text='+encodeURIComponent(msg.textContent.slice(1,-1));
+  }
+  boxes.forEach(function(b){b.addEventListener('change',update)});update();
+  // o botão do topo só aparece quando nenhum botão principal está na tela
+  var nav=document.getElementById('nav-cta'),seen=new Set();
+  if('IntersectionObserver' in window){
+    nav.classList.add('off');
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){e.isIntersecting?seen.add(e.target):seen.delete(e.target)});
+      nav.classList.toggle('off',seen.size>0);
+    });
+    document.querySelectorAll('[data-cta]').forEach(function(a){io.observe(a)});
+  }
+})();
+</script>
+</body>
+</html>
